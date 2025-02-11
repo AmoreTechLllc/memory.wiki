@@ -12,4 +12,4 @@
 
 ### Resources
 
-- [Solid OICD](https://solid.github.io/solid-oidc/) (the openid protocol used under the hood)
+- <a href="https://solid.github.io/solid-oidc/" target="_blank">Solid OICD</a> (the openid protocol used under the hood)
