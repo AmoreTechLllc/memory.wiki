@@ -8,8 +8,11 @@
 - app service
 - public-posts service
 
-## Auth service
+## Table
 
-### Resources
+| Name | Cached | Group |
+| ---  | ---    | ---   |
+| [access-description-sets](https://github.com/outlaw-dame/memory/wiki/Molecular-services#access-description-sets) | :x: | No Group |
 
-- <a href="https://solid.github.io/solid-oidc/" target="_blank">Solid OICD</a> (the openid protocol used under the hood)
+#### access-description-sets
+
