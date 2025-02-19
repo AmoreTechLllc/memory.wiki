@@ -27,15 +27,35 @@ Services not maintained and not modified by memory.
 
 ###### Actions
 
-| Name | descripton | params | modified |
+| Name | description | parameters | modified |
 | --- | --- | --- | --- |
 | create | | (uuid: string, username: string, password: string, email: string, webId: string) | :red_circle:  |
+| attachWebId | attaches a webid to an account  | (accountUri: string, webId: string) | :red_circle:  |
+| verify | verifify if username and password is correct  | (username: string, password: string) | :red_circle:  |
+| usernameExists | check if username exists in the current pod  | (username: string) | :red_circle:  |
+| emailExists | check if email exists in the current pod  | (email: string) | :red_circle:  |
+| find | searches for accounts that are not tombstones  | can be everything that is contained by the account | :red_circle:  |
+| findByUsername | searches for accounts by username  | (username: string) | :red_circle:  |
+| findByWebId | searches for accounts by WebId  | (WebId: string) | :red_circle:  |
+| findByEmail | searches for accounts by Email  | (Email: string) | :red_circle:  |
+| setPassword | updates password of a webid  | (webid: string, password: string) | :red_circle:  |
+| setNewPassword | updats password when the given tokan is the same as resetPasswordToken | (webid: string, password: string, token: string) | :red_circle:  |
+| generateResetPasswordToken | sets a password reset token for a webid  | (webId: string) | :red_circle:  |
+| findDatasetByWebId | searches account by given webId or the meta webId and returns the username  | (webId: string) | :red_circle:  |
+| findSettingsByWebId | returns the `email` and `preferredLocale` of an account by webId  | (webId: string) | :red_circle:  |
+| updateAccountSettings | update email and password. webId is taken from meta  | (currentPassword: string, email: string, newPassword: string) | :red_circle:  |
+| deleteByWebId | completely remove an account from DB | (webId: string) | :red_circle:  |
+| setTombstone | sets all values of an account to undefined except for `webId`, `username` and `deletedAt`  | (webId: string) | :red_circle: |
+
 
 ###### Methods
 
-| Name | descripton | params | modified |
+| Name | description | parameters | modified |
 | --- | --- | --- | --- |
-| isValidUsername | Check if a given username is not reserved, a swearword, does not include unwanted characters and does not already exist | (ctx, username: string) | :green_circle: |
+| isValidUsername | Check if a given username is not reserved, a swearword, does not include unwanted characters and does not already exist | (ctx, username: string): Promise<true> | :green_circle: |
+| hashPassword | returns a hash for a given password | (password: string) => Promise<string> | :red_circle: |
+| comparePassword | compares a password to a hash | (password: string, hash: string) => Promise<boolean> | :red_circle: |
+| generateResetPasswordToken | returns a random hash | () => Promise<string> | :red_circle: |
 
 
 
