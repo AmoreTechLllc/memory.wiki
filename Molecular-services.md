@@ -1,18 +1,42 @@
-## List of all Molecular Services
+# List of all Molecular Services
 
-- [Auth service](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth-service)
-- Core service
-- Nodeinfo service
-- Notification-listener service
-- proxy service
-- app service
-- public-posts service
+an uncomplete list of all services accessible by the moleculer backend
 
-## Table
+## Services
 
-| Name | Cached | Group |
+### Memory Services
+
+Services modified or created by memory.
+
+
+### External Services
+
+Services not maintained and not modified by memory.
+
+#### Groups
+
+- [Auth](https://github.com/outlaw-dame/memory/wiki/Molecular-services#Auth)
+
+| Name | Group | Description |
 | ---  | ---    | ---   |
-| [access-description-sets](https://github.com/outlaw-dame/memory/wiki/Molecular-services#access-description-sets) | :x: | No Group |
+| [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth.account) | Auth | |
 
-#### access-description-sets
+#### Auth
+
+##### auth.account
+
+###### Actions
+
+| Name | descripton | params | modified |
+| --- | --- | --- | --- |
+| create | | (uuid: string, username: string, password: string, email: string, webId: string) | :x: |
+
+###### Methods
+
+| Name | descripton | params | modified |
+| --- | --- | --- | --- |
+| isValidUsername | Check if a given username is not reserved, a swearword, does not include unwanted characters and does not already exist | (ctx, username: string) | :heavy_check_mark: |
+
+
+
 
