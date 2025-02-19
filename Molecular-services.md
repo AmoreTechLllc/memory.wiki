@@ -29,13 +29,13 @@ Services not maintained and not modified by memory.
 
 | Name | descripton | params | modified |
 | --- | --- | --- | --- |
-| create | | (uuid: string, username: string, password: string, email: string, webId: string) | :x: |
+| create | | (uuid: string, username: string, password: string, email: string, webId: string) | :red_circle:  |
 
 ###### Methods
 
 | Name | descripton | params | modified |
 | --- | --- | --- | --- |
-| isValidUsername | Check if a given username is not reserved, a swearword, does not include unwanted characters and does not already exist | (ctx, username: string) | :heavy_check_mark: |
+| isValidUsername | Check if a given username is not reserved, a swearword, does not include unwanted characters and does not already exist | (ctx, username: string) | :green_circle: |
 
 
 
