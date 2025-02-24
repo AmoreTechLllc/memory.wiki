@@ -29,7 +29,7 @@ Services not maintained and not modified by memory.
 
 | Name | description | parameters | modified |
 | --- | --- | --- | --- |
-| create | | (uuid: string, username: string, password: string, email: string, webId: string) | :red_circle:  |
+| create | Creates a new account. must provide eather username or email | (uuid: string, username?: string, password: string, email?: string, webId: string) | :red_circle:  |
 | attachWebId | attaches a webid to an account  | (accountUri: string, webId: string) | :red_circle:  |
 | verify | verifify if username and password is correct  | (username: string, password: string) | :red_circle:  |
 | usernameExists | check if username exists in the current pod  | (username: string) | :red_circle:  |
