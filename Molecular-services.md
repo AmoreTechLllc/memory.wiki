@@ -19,7 +19,7 @@ Services not maintained and not modified by memory.
 
 | Name | Group | Description |
 | ---  | ---    | ---   |
-| [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth.account) | Auth | |
+| [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth.account) | Auth | Handles Signin and Signup.  |
 
 #### Auth
 
