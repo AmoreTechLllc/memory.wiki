@@ -52,7 +52,7 @@ Services not maintained and not modified by memory.
 
 | Name | description | parameters | modified |
 | --- | --- | --- | --- |
-| isValidUsername | Check if a given username is not reserved, a swearword, does not include unwanted characters and does not already exist | (ctx, username: string): Promise<true> | :green_circle: |
+| isValidUsername | Check if a given username is not reserved, a swearword, does not include unwanted characters and does not already exist | (ctx, username: string): Promise<true> | :green_circle: <br/> Added slur detection |
 | hashPassword | returns a hash for a given password | (password: string) => Promise<string> | :red_circle: |
 | comparePassword | compares a password to a hash | (password: string, hash: string) => Promise<boolean> | :red_circle: |
 | generateResetPasswordToken | returns a random hash | () => Promise<string> | :red_circle: |
