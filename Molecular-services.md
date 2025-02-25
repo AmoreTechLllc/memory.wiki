@@ -32,6 +32,7 @@ Services not maintained and not modified by memory.
 | [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#authaccount) | Auth | Handles Sign-in and Signup.  |
 | [pod-outbox](https://github.com/outlaw-dame/memory/wiki/Molecular-services#pod-outbox) | User Actions | Used to post as a user |
 | [jsonld.context](https://github.com/outlaw-dame/memory/wiki/Molecular-services#jsonldcontext) |
+| [activitypub.outbox](https://github.com/outlaw-dame/memory/wiki/Molecular-services#activitypuboutbox) |
 |$node||
 |access-description-sets||
 |access-grants||
@@ -47,7 +48,6 @@ Services not maintained and not modified by memory.
 |activitypub.inbox||
 |activitypub.like||
 |activitypub.object||
-|activitypub.outbox||
 |activitypub.reply||
 |activitypub.side-effects||
 |actors||
@@ -161,3 +161,25 @@ also mentioned in the [Activity Pod Docs](https://docs.activitypods.org/app-fram
 | merge | | | :red_circle: |
 | parse | | | :red_circle: |
 | validate | | | :red_circle: |
+
+##### activitypub.outbox
+
+###### Actions
+
+| Name | description | parameters | modified |
+| --- | --- | --- | --- |
+| post | post to the given collection | (collectionUri, username, ... activity) => unknown | :red_circle: |
+| updateCollectionsOptions | | (dataset: unknown) => void | :red_circle: |
+
+###### Methods
+
+| Name | description | parameters | modified |
+| --- | --- | --- | --- |
+| isLocalActor | checks if uri starts with baseUri | (uri: string) => boolean | :red_circle: |
+| localPost | | (recipients: unknown, activity: unknown) => { success, failures } | :red_circle: |
+
+####### Queues
+
+- remotePost
+
+
