@@ -25,7 +25,7 @@ Services not maintained and not modified by memory.
 #### Groups
 
 - [Auth](https://github.com/outlaw-dame/memory/wiki/Molecular-services#Auth)
-- [User Actions](https://github.com/outlaw-dame/memory/wiki/Molecular-services#UserActions)
+- [User Actions](https://github.com/outlaw-dame/memory/wiki/Molecular-services#user-actions)
 
 | Name | Group | Description |
 | ---  | ---    | ---   |
