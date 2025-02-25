@@ -29,6 +29,7 @@ Services not maintained and not modified by memory.
 | Name | Group | Description |
 | ---  | ---    | ---   |
 | [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth.account) | Auth | Handles Signin and Signup.  |
+| [pod-outbox](https://github.com/outlaw-dame/memory/wiki/Molecular-services#pod-outbox) | UserActions | Used to post as a user |
 |$node||
 |access-description-sets||
 |access-grants||
@@ -79,7 +80,6 @@ Services not maintained and not modified by memory.
 |pod-collections||
 |pod-containers||
 |pod-notifications||
-|pod-outbox||
 |pod-permissions||
 |pod-resources||
 |pod-wac-groups||
@@ -135,6 +135,15 @@ Services not maintained and not modified by memory.
 | comparePassword | compares a password to a hash | (password: string, hash: string) => Promise<boolean> | :red_circle: |
 | generateResetPasswordToken | returns a random hash | () => Promise<string> | :red_circle: |
 
+#### User Actions
 
+##### pod-outbox
 
+also mentioned in the [ActivityPod Docs](https://docs.activitypods.org/app-framework/backend/posting-as-the-user/)
+
+###### Actions
+
+| Name | description | parameters | modified |
+| --- | --- | --- | --- |
+| post | Posting as the given user | (activity, actorUri: string) | :red_circle: |
 
