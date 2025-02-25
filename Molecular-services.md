@@ -29,9 +29,9 @@ Services not maintained and not modified by memory.
 
 | Name | Group | Description |
 | ---  | ---    | ---   |
-| [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth.account) | Auth | Handles Sign-in and Signup.  |
+| [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#authaccount) | Auth | Handles Sign-in and Signup.  |
 | [pod-outbox](https://github.com/outlaw-dame/memory/wiki/Molecular-services#pod-outbox) | User Actions | Used to post as a user |
-| [jsonld.context](https://github.com/outlaw-dame/memory/wiki/Molecular-services#jsonld.context) |
+| [jsonld.context](https://github.com/outlaw-dame/memory/wiki/Molecular-services#jsonldcontext) |
 |$node||
 |access-description-sets||
 |access-grants||
