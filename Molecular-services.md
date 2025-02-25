@@ -174,7 +174,7 @@ also mentioned in the [Activity Pod Docs](https://docs.activitypods.org/app-fram
 | isLocalActor | checks if uri starts with baseUri | (uri: string) => boolean | :red_circle: |
 | localPost | | (recipients: unknown, activity: unknown) => { success, failures } | :red_circle: |
 
-####### Queues
+###### Queues
 
 - remotePost
 
