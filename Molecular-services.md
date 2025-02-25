@@ -29,8 +29,9 @@ Services not maintained and not modified by memory.
 
 | Name | Group | Description |
 | ---  | ---    | ---   |
-| [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth.account) | Auth | Handles Signin and Signup.  |
-| [pod-outbox](https://github.com/outlaw-dame/memory/wiki/Molecular-services#pod-outbox) | UserActions | Used to post as a user |
+| [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth.account) | Auth | Handles Sign-in and Signup.  |
+| [pod-outbox](https://github.com/outlaw-dame/memory/wiki/Molecular-services#pod-outbox) | User Actions | Used to post as a user |
+| [jsonld.context](https://github.com/outlaw-dame/memory/wiki/Molecular-services#jsonld.context) |
 |$node||
 |access-description-sets||
 |access-grants||
@@ -60,7 +61,6 @@ Services not maintained and not modified by memory.
 |data-grants||
 |jsonld||
 |jsonld.api||
-|jsonld.context||
 |jsonld.document-loader||
 |jsonld.parser||
 |keys||
@@ -108,21 +108,21 @@ Services not maintained and not modified by memory.
 
 | Name | description | parameters | modified |
 | --- | --- | --- | --- |
-| create | Creates a new account. must provide eather username or email | (uuid: string, username?: string, password: string, email?: string, webId: string) | :red_circle:  |
-| attachWebId | attaches a webid to an account  | (accountUri: string, webId: string) | :red_circle:  |
-| verify | verifify if username and password is correct  | (username: string, password: string) | :red_circle:  |
+| create | Creates a new account. Must provide either username or email | (uuid: string, username?: string, password: string, email?: string, webId: string) | :red_circle:  |
+| attachWebId | attaches a WebID to an account  | (accountUri: string, webId: string) | :red_circle:  |
+| verify | verify if username and password is correct  | (username: string, password: string) | :red_circle:  |
 | usernameExists | check if username exists in the current pod  | (username: string) | :red_circle:  |
 | emailExists | check if email exists in the current pod  | (email: string) | :red_circle:  |
 | find | searches for accounts that are not tombstones  | can be everything that is contained by the account | :red_circle:  |
 | findByUsername | searches for accounts by username  | (username: string) | :red_circle:  |
-| findByWebId | searches for accounts by WebId  | (WebId: string) | :red_circle:  |
+| findByWebId | searches for accounts by WebID  | (WebId: string) | :red_circle:  |
 | findByEmail | searches for accounts by Email  | (Email: string) | :red_circle:  |
-| setPassword | updates password of a webid  | (webid: string, password: string) | :red_circle:  |
-| setNewPassword | updats password when the given tokan is the same as resetPasswordToken | (webid: string, password: string, token: string) | :red_circle:  |
-| generateResetPasswordToken | sets a password reset token for a webid  | (webId: string) | :red_circle:  |
-| findDatasetByWebId | searches account by given webId or the meta webId and returns the username  | (webId: string) | :red_circle:  |
+| setPassword | updates password of a WebID  | (webid: string, password: string) | :red_circle:  |
+| setNewPassword | updates password when the given token is the same as resetPasswordToken | (webid: string, password: string, token: string) | :red_circle:  |
+| generateResetPasswordToken | sets a password reset token for a WebID  | (webId: string) | :red_circle:  |
+| findDatasetByWebId | searches account by given WebID or the meta WebID and returns the username  | (webId: string) | :red_circle:  |
 | findSettingsByWebId | returns the `email` and `preferredLocale` of an account by webId  | (webId: string) | :red_circle:  |
-| updateAccountSettings | update email and password. webId is taken from meta  | (currentPassword: string, email: string, newPassword: string) | :red_circle:  |
+| updateAccountSettings | update email and password. WebID is taken from meta  | (currentPassword: string, email: string, newPassword: string) | :red_circle:  |
 | deleteByWebId | completely remove an account from DB | (webId: string) | :red_circle:  |
 | setTombstone | sets all values of an account to undefined except for `webId`, `username` and `deletedAt`  | (webId: string) | :red_circle: |
 
@@ -140,7 +140,7 @@ Services not maintained and not modified by memory.
 
 ##### pod-outbox
 
-also mentioned in the [ActivityPod Docs](https://docs.activitypods.org/app-framework/backend/posting-as-the-user/)
+also mentioned in the [Activity Pod Docs](https://docs.activitypods.org/app-framework/backend/posting-as-the-user/)
 
 ###### Actions
 
@@ -148,3 +148,16 @@ also mentioned in the [ActivityPod Docs](https://docs.activitypods.org/app-frame
 | --- | --- | --- | --- |
 | post | Posting as the given user | (activity, actorUri: string) | :red_circle: |
 
+#### Other
+
+##### jsonld.context
+
+##### Actions
+
+| Name | description | parameters | modified |
+| --- | --- | --- | --- |
+| get | gets a default context | () => string[] | :red_circle: |
+| getLocal | | () => unknown | :red_circle: |
+| merge | | | :red_circle: |
+| parse | | | :red_circle: |
+| validate | | | :red_circle: |
