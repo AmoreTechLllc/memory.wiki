@@ -8,6 +8,15 @@ an uncomplete list of all services accessible by the moleculer backend
 
 Services modified or created by memory.
 
+- [public-posts](https://github.com/outlaw-dame/memory/wiki/Molecular-services#public-posts)
+
+#### public-posts
+
+Service to get Posts from the OpenSearch Instance
+
+##### 
+
+
 
 ### External Services
 
