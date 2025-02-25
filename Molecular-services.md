@@ -29,6 +29,75 @@ Services not maintained and not modified by memory.
 | Name | Group | Description |
 | ---  | ---    | ---   |
 | [auth.account](https://github.com/outlaw-dame/memory/wiki/Molecular-services#auth.account) | Auth | Handles Signin and Signup.  |
+|$node||
+|access-description-sets||
+|access-grants||
+|access-needs||
+|access-needs-groups||
+|activitypub||
+|activitypub.activity||
+|activitypub.actor||
+|activitypub.api||
+|activitypub.collection||
+|activitypub.collections-registry||
+|activitypub.follow||
+|activitypub.inbox||
+|activitypub.like||
+|activitypub.object||
+|activitypub.outbox||
+|activitypub.reply||
+|activitypub.side-effects||
+|actors||
+|api||
+|apigateway||
+|app||
+|app-registrations||
+|app.registration||
+|class-descriptions||
+|core||
+|data-grants||
+|jsonld||
+|jsonld.api||
+|jsonld.context||
+|jsonld.document-loader||
+|jsonld.parser||
+|keys||
+|keys.container||
+|keys.migration||
+|keys.public-container||
+|ldp||
+|ldp.api||
+|ldp.container||
+|ldp.link-header||
+|ldp.registry||
+|ldp.remote||
+|ldp.resource||
+|memoryapi||
+|nodeinfo||
+|ontologies||
+|pod-activities-watcher||
+|pod-collections||
+|pod-containers||
+|pod-notifications||
+|pod-outbox||
+|pod-permissions||
+|pod-resources||
+|pod-wac-groups||
+|public-posts||
+|signature||
+|signature.keypair||
+|signature.proxy||
+|solid-notifications.listener||
+|sparqlEndpoint||
+|timer||
+|translator||
+|triplestore||
+|triplestore.dataset||
+|webacl||
+|webacl.group||
+|webacl.resource||
+|webfinger||
+|webid||
 
 #### Auth
 
